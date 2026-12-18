@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "shuffle": {
+      "url": "https://app.addshuffle.com/api/v1/mcp"
+    }
+  }
+}

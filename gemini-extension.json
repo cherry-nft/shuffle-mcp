@@ -1,0 +1,10 @@
+{
+  "name": "shuffle",
+  "version": "1.0.0",
+  "description": "Create videos from photos with AI, review the caption and automatically cross-post approved content to Instagram, TikTok, YouTube and more.",
+  "mcpServers": {
+    "shuffle": {
+      "httpUrl": "https://app.addshuffle.com/api/v1/mcp"
+    }
+  }
+}

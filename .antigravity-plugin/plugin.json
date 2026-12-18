@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "shuffle",
+  "displayName": "Shuffle",
+  "description": "Turn photos into videos with AI. Review the captions, then cross-post to Instagram, TikTok, YouTube and more immediately or on a schedule.",
+  "version": "1.0.0",
+  "logo": "assets/shuffle.png",
+  "suggestedPrompts": [
+    "Show me the social accounts I’ve connected to Shuffle.",
+    "Turn this project photo into a short video with a caption for me to review. Don’t publish it.",
+    "Prepare this video for Instagram and TikTok. Confirm the accounts and caption with me before publishing."
+  ],
+  "author": {
+    "name": "DNFT, Inc.",
+    "url": "https://www.textshuffle.com"
+  },
+  "homepage": "https://www.textshuffle.com/mcp"
+}
